@@ -125,7 +125,7 @@ function App() {
     return (
       <main className="auth-page">
         <section className="auth-brand-panel">
-          <div className="auth-brand"><div className="brand-mark">ü</div><span>Ufak Adımlar</span></div>
+          <div className="auth-brand"><div className="brand-mark">u</div><span>UfakLab</span></div>
           <div className="auth-illustration" aria-hidden="true">
             <div className="auth-sun">☀</div><div className="auth-leaf auth-leaf-one"/><div className="auth-leaf auth-leaf-two"/>
             <div className="auth-baby"><div className="auth-baby-face">•ᴗ•</div><div className="auth-baby-body"/></div>
@@ -140,7 +140,7 @@ function App() {
             </div>
             <div className="auth-heading">
               <h2>{authMode === 'login' ? 'Tekrar hoş geldiniz' : 'Hesabınızı oluşturun'}</h2>
-              <p>{authMode === 'login' ? 'Çocuğunuzun gelişimini devam ettirmek için giriş yapın.' : 'Ufak Adımlar yolculuğuna aile olarak başlayın.'}</p>
+              <p>{authMode === 'login' ? 'Çocuğunuzun gelişimini devam ettirmek için giriş yapın.' : 'UfakLab yolculuğuna aile olarak başlayın.'}</p>
             </div>
             {authMode === 'register' && (
               <label>Ad soyad<input type="text" value={authForm.name} onChange={e => updateAuth('name', e.target.value)} placeholder="Örn. Ayşe Yıldız" autoComplete="name"/></label>
@@ -167,7 +167,7 @@ function App() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <div className="brand"><div className="brand-mark">ü</div><span>Ufak Adımlar</span></div>
+        <div className="brand"><div className="brand-mark">u</div><span>UfakLab</span></div>
         <nav className="main-nav" aria-label="Ana menü">
           {navItems.map(([label, icon]) => (
             <button key={label} className={activeNav === label ? 'nav-item active' : 'nav-item'} onClick={() => setActiveNav(label)}>

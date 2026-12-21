@@ -1,5 +1,13 @@
-.app-shell { display:flex; min-height:100vh; background:#f6f8f5; }
-.auth-page { min-height:100vh; display:grid; grid-template-columns:minmax(380px,44%) 1fr; background:#fff }
+.app-shell 
+{ display:flex; 
+  min-height:100vh; 
+  background:#f6f8f5; }
+  
+.auth-page 
+{ min-height:100vh; 
+display:grid; 
+grid-template-columns:minmax(380px,44%) 1fr; 
+background:#fff }
 .auth-brand-panel { position:relative; overflow:hidden; display:flex; flex-direction:column; padding:34px 42px; background:linear-gradient(145deg,#edf5ef 0%,#f6eee1 100%) }
 .auth-brand { display:flex;align-items:center;gap:10px;color:#315948;font-size:18px;font-weight:800 }
 .auth-illustration { position:absolute;left:7%;right:5%;bottom:18%;height:390px }

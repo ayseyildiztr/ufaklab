@@ -1,6 +1,6 @@
-# Ufak Adımlar
+# UfakLab
 
-Ufak Adımlar; 0–6 yaş çocukların gelişimini kaygı odaklı olmayan, gözlem temelli ve uzman yönlendirmesine açık bir şekilde ailelerin yanına taşıyan bir çocuk gelişimi takip platformudur.
+UfakLab; 0–6 yaş çocukların gelişimini kaygı odaklı olmayan, gözlem temelli ve uzman yönlendirmesine açık bir şekilde ailelerin yanına taşıyan bir çocuk gelişimi takip platformudur.
 
 İlk sürüm, ebeveynin çocuğun doğum bilgilerini kaydedip aylık gelişim basamaklarını gözlemlediği, evde uygulanabilecek kısa etkinliklere ulaşabildiği ve çocuğu bir uzmana götürürken kullanabileceği gelişim özetini hazırlayabildiği bir web deneyimini hedefler.
 
